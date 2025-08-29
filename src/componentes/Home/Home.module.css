@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&display=swap');
+
+
+/* Menu*/ 
+
+
+.titulochiqueUm {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 4.2rem;
+  font-weight: 700;
+  /*color: #553f24;*/
+  /* text-align: center; */
+  margin: 15rem 0 1px;
+  letter-spacing: 4px;
+}
+
+.titulochiqueDois {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 4.2rem;
+    font-weight: 700;
+    /*color: #553f24;*/
+    /* text-align: center; */
+    margin: 1px 9rem 80px;
+    letter-spacing: 4px;
+  }
+
+.subtitulochique {
+  font-family: 'Cinzel', serif;
+  font-size: 2rem;             
+  font-weight: 400;
+  color: #553f24;               
+  /*text-align: center;*/
+  margin: 150px 9rem 40px;          
+  /*letter-spacing: 0.5px;*/
+}
+
+.home {
+   /* padding: 3rem 7.5rem 6.25rem;*/
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+.minhasFotos{
+    max-width: 30%;
+}
+
+@media (max-width: 744px) {
+ 
+    .home {
+        /*padding: 2rem 1rem;*/
+        display: block;
+      }
+
+    .imagens {
+      height: 307px;
+      float: left;
+    }
+ 
+    .imagens > .arianaGrande,
+    .imagens > .minhaFoto,
+    .imagens > .circuloColorido {
+      left: 0;
+      right: 0;
+      margin: 0 auto;
+    }
+ 
+    .imagens > .minhaFoto {
+      width: 170px;
+      transform: translate(5rem, 0px);
+    }
+ 
+  
+  }
+
+  .scrolldown {
+    position: fixed;
+    bottom: 20px;
+    right: 20px; 
+    transform: translateX(-50%);
+    font-size: 1rem;
+    font-family: 'Playfair Display', serif;
+    color: #333;
+    background: #d9c8bf;
+    padding: 8px 16px;
+    border-radius: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    opacity: 1;
+    transition: opacity 0.6s ease;
+    animation: bounce 1.5s infinite;
+  }
+  
+  .hidden {
+    opacity: 0;
+    pointer-events: none;
+  }
+  
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }

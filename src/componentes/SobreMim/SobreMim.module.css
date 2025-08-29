@@ -1,0 +1,61 @@
+/*Sobre mim*/
+
+.sobrecontainer {
+    background-color: #b1a79b; 
+    padding: 10px 20px; /*60px 20px*/
+    text-align: center;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 6.5rem auto 5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+  }
+  
+  .sobrecontainer h2 {
+    font-family: 'Cinzel Decorative', serif; 
+    font-size: 2.5rem;
+    color: #5C4033; 
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+  }
+  
+  .sobrecontainer p {
+    font-family: 'Cinzel', serif; 
+    font-size: 1.1rem;
+    color: #8B5E3C; 
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .DivSobreMim{
+    display: flex;
+  }
+
+  .minhasFotos{
+    max-width: 75%;
+    margin: 10px 10px 10px 100px;
+  }
+
+  .DivSobreTexto{
+    max-width: 100%;
+  }
+
+  .TextoSobreMim {
+    font-family: 'Cinzel', serif; 
+   font-size: 1rem;             
+    color: #8B5E3C;               
+    line-height: 1.8;               
+    letter-spacing: 0.5px;          
+    text-align: justify;            
+    max-width: 750px;               
+    margin: 40px 20px 10px 100px;              
+    padding: 10px 20px 10px 10px;
+    background: rgba(245, 230, 218, 0.4); 
+    border-radius: 12px;           
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); 
+    transition: transform 0.3s ease;
+  }
+  
+  /* .TextoSobreMim {
+    transform: translateY(-3px);    
+  } */

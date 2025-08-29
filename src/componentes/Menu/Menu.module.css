@@ -1,0 +1,56 @@
+/* Importando uma fonte bonita do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap');
+
+/* Fundo clean em marrom claro/bege */
+.menuheader {
+  background: #b1a79b;
+  border-bottom: 2px solid #ffffff; /* linha sutil para separar */
+  font-family: 'Playfair Display', serif; /* fonte delicada aplicada */
+  position: fixed;
+  width: 100%;
+}
+
+.menucontainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 40px;
+}
+
+/* Nav bem espaçado */
+.menunav {
+  display: flex;
+  justify-content: center;
+  gap: 80px; /* bastante espaço entre os links */
+}
+
+/* Links minimalistas e elegantes */
+.menunav a {
+  position: relative;
+  color: #000000;
+  font-weight: 500;
+  font-size: 1.1rem;
+  text-decoration: none;
+  padding: 8px 0;
+  transition: color 0.3s ease;
+  letter-spacing: 0.5px; /* dá um ar mais delicado */
+}
+
+/* Underline elegante */
+.menunav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background-color: #333; /* marrom suave */
+  transition: width 0.3s ease;
+}
+
+.menunav a:hover {
+  color: #333; /* marrom de destaque */
+}
+
+.menunav a:hover::after {
+  width: 100%;
+}

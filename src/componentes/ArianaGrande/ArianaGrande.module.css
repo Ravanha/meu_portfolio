@@ -1,0 +1,74 @@
+.arianaGrande{
+    width: 33rem;
+  }
+  
+  .imagemEuAri{
+    text-align: center;
+    margin: 1rem auto 5rem;
+  }
+  
+  .euAri{
+    width: 30rem;
+  }
+  
+  .TextoSobreAriana{
+    font-family: 'Cinzel', serif; 
+    font-size: 1rem;             
+     color: #8B5E3C;               
+     line-height: 1.8;               
+     letter-spacing: 0.5px;          
+     text-align: justify;            
+     max-width: 750px;               
+     margin: 40px 20px 10px 100px;              
+     padding: 10px 20px 10px 10px;
+     background: rgba(245, 230, 218, 0.4); 
+     border-radius: 12px;           
+     box-shadow: 0 2px 6px rgba(0,0,0,0.1); 
+     transition: transform 0.3s ease;
+  }
+  
+  .divAriana{
+    margin: 10px 100px 10px 10px;
+  }
+  
+  .sobrecontainer h4 {
+    font-family: 'Cinzel Decorative', serif; 
+    font-size: 1.5rem;
+    color: #5C4033; 
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+  }
+  
+  .homeDois {
+     padding: 3rem 7.5rem 6.25rem;
+     background-color: var(--azul-escuro);
+     color: var(--branco);
+     display: flex;
+   }
+
+   .sobrecontainer {
+    background-color: #b1a79b; 
+    padding: 10px 20px; /*60px 20px*/
+    text-align: center;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 6.5rem auto 5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+  }
+  
+  .sobrecontainer h2 {
+    font-family: 'Cinzel Decorative', serif; 
+    font-size: 2.5rem;
+    color: #5C4033; 
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+  }
+  
+  .sobrecontainer p {
+    font-family: 'Cinzel', serif; 
+    font-size: 1.1rem;
+    color: #8B5E3C; 
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0 auto;
+  }

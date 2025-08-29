@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap');
+
+.rodape {
+  background: #b1a79b; /* mesmo tom do menu */
+  color: #000; /* texto em preto */
+  font-family: 'Playfair Display', serif;
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 20px 0;
+  border-top: 1px solid #ffffff; /* linha sutil no topo */
+  letter-spacing: 0.5px;
+}

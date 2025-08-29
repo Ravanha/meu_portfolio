@@ -1,0 +1,40 @@
+.sobrecontainer {
+    background-color: #b1a79b; 
+    padding: 10px 20px; /*60px 20px*/
+    text-align: center;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 6.5rem auto 5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+  }
+  
+  .sobrecontainer h2 {
+    font-family: 'Cinzel Decorative', serif; 
+    font-size: 2.5rem;
+    color: #5C4033; 
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+  }
+  
+  .sobrecontainer p {
+    font-family: 'Cinzel', serif; 
+    font-size: 1.1rem;
+    color: #8B5E3C; 
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+.projeto h1{
+    text-align: center;
+}
+
+.lista{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 1.5rem; /*Da espaco entre os elementos*/
+    margin-block: 1rem;
+}
